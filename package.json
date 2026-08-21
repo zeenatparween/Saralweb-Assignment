@@ -1,0 +1,14 @@
+{
+  "name": "saralweb-sde-persistent-priority-queue",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Persistent priority queue implementation for Saralweb SDE assignment",
+  "main": "module.js",
+  "scripts": {
+    "test": "node test.js",
+    "demo": "node example.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
